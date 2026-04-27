@@ -2,6 +2,8 @@ import { StyleSheet, Text, View } from 'react-native'
 import React from 'react'
 import { SafeAreaView } from 'react-native-safe-area-context'
 
+
+
 const Add = () => {
   return (
     <SafeAreaView style ={styles.body}>
@@ -15,6 +17,8 @@ const Add = () => {
 
 export default Add
 
+
+// Styling here
 const styles = StyleSheet.create({
 
      body:{
